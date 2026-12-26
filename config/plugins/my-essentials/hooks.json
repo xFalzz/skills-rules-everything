@@ -1,0 +1,18 @@
+{
+  "my-essentials-auto-skill-router": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./scripts/auto-skill-router.mjs",
+        "timeout": 4
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/auto-skill-router.mjs",
+        "timeout": 4
+      }
+    ]
+  }
+}

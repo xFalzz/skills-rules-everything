@@ -1,0 +1,160 @@
+﻿[
+    {
+        "folder":  "addyosmani-agent-skills",
+        "url":  "https://github.com/addyosmani/agent-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "agentic-awesome-skills",
+        "url":  "https://github.com/sickn33/agentic-awesome-skills.git",
+        "sparse":  true,
+        "sparsePaths":  [
+                            "CATALOG.md",
+                            "skills_index.json",
+                            "README.md",
+                            "skills/deep-research",
+                            "skills/clean-code",
+                            "skills/copywriting",
+                            "skills/docker-expert",
+                            "skills/nextjs-app-router-patterns",
+                            "skills/presentation-deck",
+                            "skills/career-ops"
+                        ],
+        "notes":  "3,162+ indexed skills; uses lightweight sparse checkout so disk stays small."
+    },
+    {
+        "folder":  "anthropics-skills",
+        "url":  "https://github.com/anthropics/skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "antigravity-skills",
+        "url":  "https://github.com/rmyndharis/antigravity-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "awesome-claude-skills",
+        "url":  "https://github.com/ComposioHQ/awesome-claude-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "better-auth-skills",
+        "url":  "https://github.com/better-auth/skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "caveman-skills",
+        "url":  "https://github.com/juliusbrussee/caveman.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "claude-seo",
+        "url":  "https://github.com/AgricIDaniel/claude-seo.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "cloudflare-security-audit-skill",
+        "url":  "https://github.com/cloudflare/security-audit-skill.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "cloudflare-skills",
+        "url":  "https://github.com/cloudflare/skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "emilkowalski-skills",
+        "url":  "https://github.com/emilkowalski/skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "gsap-skills",
+        "url":  "https://github.com/greensock/gsap-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "impeccable-skills",
+        "url":  "https://github.com/pbakaus/impeccable.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "marketingskills",
+        "url":  "https://github.com/coreyhaines31/marketingskills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "mattpocock-skills",
+        "url":  "https://github.com/mattpocock/skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "microsoft-playwright-cli",
+        "url":  "https://github.com/microsoft/playwright-cli.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "obra-superpowers",
+        "url":  "https://github.com/obra/superpowers.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "obsidian-skills",
+        "url":  "https://github.com/obsidianmd/obsidian-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "prisma-skills",
+        "url":  "https://github.com/prisma/skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "remotion-skills",
+        "url":  "https://github.com/remotion-dev/skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "rigorpilot-skills",
+        "url":  "https://github.com/lllllllama/rigorpilot-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "stitch-skills",
+        "url":  "https://github.com/google-labs-code/stitch-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "supabase-agent-skills",
+        "url":  "https://github.com/supabase/agent-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "taste-skill",
+        "url":  "https://github.com/leonxlnx/taste-skill.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "tech-leads-club-agent-skills",
+        "url":  "https://github.com/tech-leads-club/agent-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "ui-ux-pro-max-skill",
+        "url":  "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "vercel-agent-browser",
+        "url":  "https://github.com/vercel-labs/agent-browser.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "vercel-agent-skills",
+        "url":  "https://github.com/vercel-labs/agent-skills.git",
+        "sparse":  false
+    },
+    {
+        "folder":  "vercel-skills",
+        "url":  "https://github.com/vercel-labs/skills.git",
+        "sparse":  false
+    }
+]

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "description": "External plugins, MCP servers, and CLI tools installed alongside the Antigravity personal setup kit.",
+  "gitPlugins": [
+    {
+      "name": "antislop",
+      "repo": "https://github.com/miqdadbadjuber/anti-slop.git",
+      "targetDir": "~/.gemini/config/plugins/antislop",
+      "required": true,
+      "notes": "Includes 7 skills including antislop-pixel (UI reproduction & design.md extraction). Update via git pull --ff-only."
+    },
+    {
+      "name": "agy-fast",
+      "repo": "https://github.com/INK-Q/agy-fast.git",
+      "targetDir": "~/.gemini/config/plugins/agy-fast",
+      "required": true,
+      "installWindows": "irm https://raw.githubusercontent.com/INK-Q/agy-fast/main/install.ps1 | iex",
+      "installUnix": "curl -fsSL https://raw.githubusercontent.com/INK-Q/agy-fast/main/install.sh | sh",
+      "verifyCommand": "node \"~/.gemini/config/plugins/agy-fast/scripts/install.mjs\" doctor",
+      "notes": "5 eager MCP accelerator tools (batch_search, apply_edits, read_slices, quick_outline, run_checks) + SessionStart snapshot + routing AGENTS.md."
+    }
+  ],
+  "cliAndMcpTools": [
+    {
+      "name": "codegraph",
+      "package": "@colbymchenry/codegraph",
+      "required": true,
+      "installCommand": "npm install -g @colbymchenry/codegraph",
+      "wireCommand": "codegraph install --target antigravity --location global --yes",
+      "verifyCommand": "codegraph --version",
+      "notes": "100% local semantic code knowledge graph MCP server. Run 'codegraph init' inside each project workspace."
+    },
+    {
+      "name": "ai-memory",
+      "repo": "https://github.com/akitaonrails/ai-memory",
+      "required": false,
+      "recommended": true,
+      "installWindows": "irm https://github.com/akitaonrails/ai-memory/releases/latest/download/install.ps1 | iex",
+      "installUnix": "curl -fsSL https://github.com/akitaonrails/ai-memory/releases/latest/download/install.sh | sh",
+      "wireWindows": "& \"$env:LOCALAPPDATA\\Programs\\ai-memory\\ai-memory.exe\" setup --yes --agent antigravity-cli",
+      "wireUnix": "ai-memory setup --yes --agent antigravity-cli",
+      "postInstallBudgetAction": {
+        "keepActiveSkills": ["ai-memory-retrieval", "ai-memory-handoff"],
+        "moveToParkedSkills": [
+          "ai-memory-durable-pages",
+          "ai-memory-learning-maintenance",
+          "ai-memory-messaging",
+          "ai-memory-routing-install"
+        ]
+      },
+      "verifyUrl": "http://127.0.0.1:49374/healthz",
+      "notes": "Persistent cross-session & cross-agent long-term memory (MCP + hooks + local Markdown wiki + Web UI on /web). Native Windows is experimental."
+    },
+    {
+      "name": "figcraft",
+      "repo": "https://github.com/storytold/figcraft",
+      "required": false,
+      "recommended": false,
+      "targetDir": "~/.gemini/config/tools/figcraft",
+      "releasesApi": "https://api.github.com/repos/storytold/figcraft/releases/latest",
+      "notes": "Optional open-source Rust UI design desktop app. Download latest OS-matching zip/AppImage from GitHub Releases."
+    }
+  ]
+}

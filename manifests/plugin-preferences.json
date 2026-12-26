@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "description": "Token-budget-balanced plugin activation preferences for ~/.gemini/config/config.json. Disabled plugins remain intact locally and are auto-loaded on demand by the my-essentials Auto-Skill Router hook.",
+  "keepEnabled": [
+    "my-essentials",
+    "agy-fast",
+    "antislop",
+    "chrome-devtools-plugin",
+    "figma",
+    "firebase",
+    "gcalendar",
+    "gdocs",
+    "gdrive",
+    "gemini-api",
+    "google-antigravity-sdk",
+    "google-cloud-developer",
+    "google-developer-knowledge",
+    "gsheets",
+    "gslides",
+    "modern-web-guidance-plugin"
+  ],
+  "parkDisabled": [
+    "google_maps_platform",
+    "data-agent-kit-plugin",
+    "flutter",
+    "android-cli-plugin",
+    "chemistry",
+    "genomics",
+    "structural-biology",
+    "scientific-literature",
+    "science-overview"
+  ],
+  "tokenBudgetTargets": {
+    "rulesMaxTokens": 20000,
+    "rulesTargetPercent": "85-95%",
+    "otherCustomizationsMaxTokens": 20000,
+    "otherCustomizationsTargetPercent": "90-98%",
+    "note": "Keep both Rules and Other Customizations under 20,000 tokens so 0 rules are demoted and 0 skills/MCP tools (especially agy-fast 5/5 eager tools) are excluded."
+  }
+}

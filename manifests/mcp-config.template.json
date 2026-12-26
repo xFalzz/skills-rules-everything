@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "codegraph": {
+      "command": "codegraph",
+      "args": [
+        "serve",
+        "--mcp"
+      ]
+    },
+    "supabase": {
+      "_comment": "Replace <YOUR_PROJECT_REF> with your actual Supabase project ref, or remove if unused.",
+      "serverUrl": "https://mcp.supabase.com/mcp?project_ref=<YOUR_PROJECT_REF>&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching%2Cfeedback"
+    }
+  }
+}

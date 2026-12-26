@@ -1,0 +1,17 @@
+# Secrets, tokens & machine-specific files
+.env
+.env.*
+*.pem
+*.key
+*.bak
+auth-tokens/
+mcp_oauth_tokens.json
+oauth_creds.json
+
+# Generated / machine-local caches
+LOCAL_SKILLS_INDEX.json
+.skill_router_state.json
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db

@@ -6,7 +6,7 @@ Repositori pribadi (**`xFalzz/skills-rules-everything`**) berisi seluruh setup *
 
 Prompt sakti beserta link github
 
-```Install semua skills, rules, agents, dan tools dari repo ini ke Antigravity saya satu per satu dengan benar." Antigravity akan otomatis membaca AGENTS.md + INSTALL_FOR_AGENTS.md, membackup konfigurasi lama, memasang semuanya tahap demi tahap, memverifikasi hasil setiap langkah, dan menjaga token budget tetap hijau.```
+```Install semua skills, rules, agents, dan tools dari repo ini https://github.com/xFalzz/skills-rules-everything.git ke Antigravity saya satu per satu dengan benar." Antigravity akan otomatis membaca AGENTS.md + INSTALL_FOR_AGENTS.md, membackup konfigurasi lama, memasang semuanya tahap demi tahap, memverifikasi hasil setiap langkah, dan menjaga token budget tetap hijau.```
 
 ## Arsitektur 4-Tier (Token Budget Aman: 0 Demoted, 0 Excluded)
 
